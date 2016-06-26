@@ -15,6 +15,10 @@
     "phpbb"
   ],
   "author": "Jamie Kerber <kerber.jg@gmail.com>",
+  "contributors": [
+    "Jamie Kerber <kerber.jg@gmail.com>",
+    "Nicholas Silvestrin <n.silvestrin98@gmail.com>"
+  ]
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/kerberjg/nodebb-plugin-bbcode-parser/issues"
@@ -23,6 +27,6 @@
     "bbcode-parser": "1.x"
   },
   "nbbpm": {
-    "compatibility": "^1.0.0"
+    "compatibility": "^1.0.3"
   }
 }
